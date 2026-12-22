@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" role="img" aria-labelledby="title desc">
+<title id="title">Harsh Bardhan Lal</title>
+<desc id="desc">A luminous cube floats above three network layers. Packets travel along circuit traces.</desc>
+<style>
+@keyframes drift{0%,100%{transform:translateY(-4px)}50%{transform:translateY(5px)}}
+@keyframes flow{to{stroke-dashoffset:-330}}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:no-preference){
+.float{animation:drift 4s ease-in-out infinite}.f1{animation-delay:-.45s}.f2{animation-delay:-.9s}.core{animation:drift 3s ease-in-out infinite}
+.packet{animation:flow 4s linear infinite}.back{animation-direction:reverse;animation-duration:5s}.status{animation:blink 2.4s ease-in-out infinite}}
+</style>
+<defs>
+<radialGradient id="bg" cx=".78" cy=".48" r=".7"><stop stop-color="#153555"/><stop offset=".55" stop-color="#0c1730"/><stop offset="1" stop-color="#080f20"/></radialGradient>
+<linearGradient id="face" x2="0" y2="1"><stop stop-color="#64ffe0"/><stop offset="1" stop-color="#1394b9"/></linearGradient>
+<filter id="light" x="-60%" y="-90%" width="220%" height="280%"><feGaussianBlur stdDeviation="5"/></filter>
+<pattern id="mesh" width="36" height="17" patternUnits="userSpaceOnUse"><path d="M0 0L36 17M36 0L0 17" stroke="#739ed5" stroke-width=".65" opacity=".58"/></pattern>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9bc9ff" opacity=".16"/></pattern>
+<clipPath id="clip"><rect width="1080" height="360" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1080" height="360" fill="url(#bg)"/>
+<rect width="1080" height="360" fill="url(#dots)"/>
+<path d="M490 360l165 -79h75l87 -42" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet " d="M490 360l165 -79h75l87 -42" fill="none" stroke="#56f6e0" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-0s"/><path d="M645 360l114 -54h104l210 -100" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet back" d="M645 360l114 -54h104l210 -100" fill="none" stroke="#63bcff" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-0.6s"/><path d="M1080 276l-94 45h-52l-82 39" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet " d="M1080 276l-94 45h-52l-82 39" fill="none" stroke="#ac8aff" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-1.2s"/><path d="M1080 67l-112 53v34l-100 48" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet back" d="M1080 67l-112 53v34l-100 48" fill="none" stroke="#56f6e0" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-1.7999999999999998s"/><path d="M574 0l101 48v29l90 43" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet " d="M574 0l101 48v29l90 43" fill="none" stroke="#63bcff" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-2.4s"/><path d="M1080 125l-66 32v30l-104 49" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet back" d="M1080 125l-66 32v30l-104 49" fill="none" stroke="#ac8aff" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-3s"/><path d="M582 274l58 -28v-37l99 -47" stroke="#365780" stroke-width="1.5" fill="none"/><path class="packet " d="M582 274l58 -28v-37l99 -47" fill="none" stroke="#56f6e0" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 316" style="animation-delay:-3.5999999999999996s"/>
+<g transform="translate(831 222)"><g class="float f0">
+<path d="M-139 0L0 66 139 0V14L0 80 -139 14Z" fill="#10203e" stroke="#ac8aff" stroke-width="1.4"/>
+<path d="M0 66L139 0V14L0 80Z" fill="#ac8aff" opacity=".3"/>
+<path d="M-139 0L0 -66 139 0 0 66Z" fill="#101d39" stroke="#ac8aff" stroke-width="2"/>
+<path d="M-139 0L0 -66 139 0 0 66Z" fill="url(#mesh)" opacity=".6"/>
+<path d="M-114 0L0 -54 114 0 0 54Z" fill="#ac8aff" fill-opacity=".09" stroke="#ac8aff" stroke-opacity=".6"/>
+<path d="M-139 0L0 66 139 0" fill="none" stroke="#ac8aff" stroke-width="5" filter="url(#light)"/>
+<circle cx="-113" cy="19" r="2.1" fill="#ac8aff"/><circle cx="-103" cy="23.75" r="2.1" fill="#ac8aff"/><circle cx="-93" cy="28.5" r="2.1" fill="#ac8aff"/><circle cx="-83" cy="33.25" r="2.1" fill="#ac8aff"/>
+<path d="M70 40l46 -22" stroke="#ac8aff" stroke-width="3" stroke-dasharray="3 4"/>
+</g></g><g transform="translate(831 176)"><g class="float f1">
+<path d="M-139 0L0 66 139 0V14L0 80 -139 14Z" fill="#10203e" stroke="#63bcff" stroke-width="1.4"/>
+<path d="M0 66L139 0V14L0 80Z" fill="#63bcff" opacity=".3"/>
+<path d="M-139 0L0 -66 139 0 0 66Z" fill="#101d39" stroke="#63bcff" stroke-width="2"/>
+<path d="M-139 0L0 -66 139 0 0 66Z" fill="url(#mesh)" opacity=".6"/>
+<path d="M-114 0L0 -54 114 0 0 54Z" fill="#63bcff" fill-opacity=".09" stroke="#63bcff" stroke-opacity=".6"/>
+<path d="M-139 0L0 66 139 0" fill="none" stroke="#63bcff" stroke-width="5" filter="url(#light)"/>
+<circle cx="-113" cy="19" r="2.1" fill="#63bcff"/><circle cx="-103" cy="23.75" r="2.1" fill="#63bcff"/><circle cx="-93" cy="28.5" r="2.1" fill="#63bcff"/><circle cx="-83" cy="33.25" r="2.1" fill="#63bcff"/>
+<path d="M70 40l46 -22" stroke="#63bcff" stroke-width="3" stroke-dasharray="3 4"/>
+</g></g><g transform="translate(831 130)"><g class="float f2">
+<path d="M-139 0L0 66 139 0V14L0 80 -139 14Z" fill="#10203e" stroke="#56f6e0" stroke-width="1.4"/>
+<path d="M0 66L139 0V14L0 80Z" fill="#56f6e0" opacity=".3"/>
+<path d="M-139 0L0 -66 139 0 0 66Z" fill="#101d39" stroke="#56f6e0" stroke-width="2"/>
+<path d="M-139 0L0 -66 139 0 0 66Z" fill="url(#mesh)" opacity=".6"/>
+<path d="M-114 0L0 -54 114 0 0 54Z" fill="#56f6e0" fill-opacity=".09" stroke="#56f6e0" stroke-opacity=".6"/>
+<path d="M-139 0L0 66 139 0" fill="none" stroke="#56f6e0" stroke-width="5" filter="url(#light)"/>
+<circle cx="-113" cy="19" r="2.1" fill="#56f6e0"/><circle cx="-103" cy="23.75" r="2.1" fill="#56f6e0"/><circle cx="-93" cy="28.5" r="2.1" fill="#56f6e0"/><circle cx="-83" cy="33.25" r="2.1" fill="#56f6e0"/>
+<path d="M70 40l46 -22" stroke="#56f6e0" stroke-width="3" stroke-dasharray="3 4"/>
+</g></g>
+<g class="core" transform="translate(0 0)">
+<ellipse cx="831" cy="133" rx="46" ry="14" fill="#56f6e0" opacity=".45" filter="url(#light)"/>
+<g stroke="#c2fff6" stroke-width="1.6" stroke-linejoin="round">
+<path d="M790 66l41 -20 41 20 -41 20Z" fill="#a8ffef"/>
+<path d="M790 66l41 20v45l-41 -20Z" fill="url(#face)"/>
+<path d="M872 66l-41 20v45l41 -20Z" fill="#107eaa"/>
+</g><path d="M801 85l8 11 -8 4m12 6l10 5" fill="none" stroke="#07324b" stroke-width="3.5"/></g>
+<g font-family="Consolas,monospace" font-size="18" fill="#56f6e0">
+<path d="M60 78l11 10 -11 10m17 0h15" stroke="#56f6e0" stroke-width="4" fill="none"/>
+<text x="110" y="95" letter-spacing="2">@HarshBardhann</text>
+<text x="60" y="184" textLength="490" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI,Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-2" fill="#f3f7ff">Harsh Bardhan Lal</text>
+<text x="62" y="230" textLength="531" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#bccde6">Networking, developer tools and terminal games</text>
+<circle class="status" cx="69" cy="285" r="5"/><text x="88" y="291" font-size="17" fill="#91b7d9" letter-spacing="1">C  /  Python  /  Shell</text>
+</g></g></svg>
