@@ -1,16 +1,19 @@
-![Harsh Bardhan Lal (@HarshBardhann) — Networking, developer tools and terminal games in C, Python and Shell](assets/network.svg)
+![Harsh Bardhan Lal · Cybersecurity and networks · @HarshBardhann](assets/identity.svg)
 
-I like finding out how things work by building them from scratch. That’s how I ended up writing both sides of seven network protocols and turning a terminal into a tank arena.
+I explore cybersecurity by building network services and testing what they accept. Two questions I keep coming back to are how a server interprets a request and what a successful validation check actually proves.
 
-### Selected projects
+### Projects
 
-**[Application Layer](https://github.com/HarshBardhann/cnc-application-layer)** · Python<br>
-Follow a request from client to server over Berkeley sockets. Includes HTTP, DNS, FTP, SMTP, POP3, TELNET and DHCP.
+**[01 / Network protocols](https://github.com/HarshBardhann/cnc-application-layer)**　·　`Python`　`Sockets`
 
-**[Universal Compiler](https://github.com/HarshBardhann/Universal-Compiler)** · Shell<br>
-Run a file in any of nine languages with one command. The script times each run, enforces a timeout and cleans up afterward.
+I built both ends of seven protocols using Berkeley sockets. Follow a DNS lookup, an HTTP request, or a mail exchange from the client to the server and back.
 
-**[TankBattelShip](https://github.com/HarshBardhann/TankBattelShip)** · C<br>
-Play against a computer opponent in the terminal. ANSI escape codes draw the action, and `termios` handles real-time controls.
+**[02 / Checksum validation](https://github.com/HarshBardhann/aadhaar-verhoeff-validator)**　·　`Python`　`Node.js`
 
-[![Pixel tanks exchanging shots over a city skyline. Open TankBattelShip.](assets/tanks.svg)](https://github.com/HarshBardhann/TankBattelShip)
+Compare two implementations of the Verhoeff algorithm for Aadhaar-formatted numbers. Both run locally. A matching checksum alone cannot establish issuance or identity.
+
+**[03 / Universal Compiler](https://github.com/HarshBardhann/Universal-Compiler)**　·　`Shell`
+
+One command runs source files across nine languages. The script tracks execution time, stops long-running processes, and cleans up temporary files.
+
+![Animated signal trace](assets/signal.svg)
